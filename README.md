@@ -26,7 +26,7 @@ I also work with a small number of funded teams as a fractional AI co-founder: [
 - [house-of-vibe](https://github.com/StartupBros-com/house-of-vibe): scripts, checkers and tests from House Notes posts, one folder per post.
 
 <!-- upstream:start -->
-Merged upstream: 48 pull requests across 10 projects, including [28 in tombii/better-ccflare](https://github.com/tombii/better-ccflare/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged), [5 in steipete/oracle](https://github.com/steipete/oracle/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged) and [3 in jundot/omlx](https://github.com/jundot/omlx/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged).
+Merged upstream: 56 pull requests across 11 projects, including [28 in tombii/better-ccflare](https://github.com/tombii/better-ccflare/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged), [9 in lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged) and [5 in steipete/oracle](https://github.com/steipete/oracle/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged).
 <!-- upstream:end -->
 
 ## Background
