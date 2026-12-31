@@ -12,11 +12,11 @@ I also work with a small number of funded teams as a fractional AI co-founder: [
 - #1 on [viberank](https://www.viberank.app/profile/StartupBros), with 520 billion tokens in Claude Code.
 - Latest from [House Notes](https://houseofvibe.ai/blog?utm_source=github&utm_medium=profile&utm_campaign=readme-notes), the House of Vibe blog:
   <!-- house-notes:start -->
+  - [Claude Code keeps using the old version of a skill after you edit it](https://houseofvibe.ai/blog/claude-code-old-skill-after-edit?utm_source=github&utm_medium=profile&utm_campaign=readme-notes) · Dec 31
   - [Check the links in your app's emails against your live site's publish settings, not just your files](https://houseofvibe.ai/blog/check-email-links-against-the-live-site?utm_source=github&utm_medium=profile&utm_campaign=readme-notes) · Dec 27
   - [Find what makes your page jump before you fix it](https://houseofvibe.ai/blog/find-what-makes-your-page-jump?utm_source=github&utm_medium=profile&utm_campaign=readme-notes) · Dec 27
   - [hov-guard or DCG for an agent that runs without asking](https://houseofvibe.ai/blog/hov-guard-vs-dcg?utm_source=github&utm_medium=profile&utm_campaign=readme-notes) · Dec 24
   - [Five Gemini 4 Neon audit prompts tested on five live repos](https://houseofvibe.ai/blog/gemini-4-neon-audit-prompts?utm_source=github&utm_medium=profile&utm_campaign=readme-notes) · Dec 10
-  - [Claude Max 20x vs ChatGPT Pro: what \$200 bought at API prices in October 2026](https://houseofvibe.ai/blog/claude-max-vs-chatgpt-pro-october-2026?utm_source=github&utm_medium=profile&utm_campaign=readme-notes) · Nov 23
   <!-- house-notes:end -->
 
 ## Open source
@@ -26,7 +26,7 @@ I also work with a small number of funded teams as a fractional AI co-founder: [
 - [house-of-vibe](https://github.com/StartupBros-com/house-of-vibe): scripts, checkers and tests from House Notes posts, one folder per post.
 
 <!-- upstream:start -->
-Merged upstream: 86 pull requests across 14 projects, including [28 in tombii/better-ccflare](https://github.com/tombii/better-ccflare/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged), [24 in daniel-munro/leaps-in-bounds](https://github.com/daniel-munro/leaps-in-bounds/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged) and [11 in lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged).
+Merged upstream: 89 pull requests across 14 projects, including [28 in tombii/better-ccflare](https://github.com/tombii/better-ccflare/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged), [27 in daniel-munro/leaps-in-bounds](https://github.com/daniel-munro/leaps-in-bounds/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged) and [11 in lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged).
 <!-- upstream:end -->
 
 ## Background
