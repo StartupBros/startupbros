@@ -26,7 +26,7 @@ I also work with a small number of funded teams as a fractional AI co-founder: [
 - [house-of-vibe](https://github.com/StartupBros-com/house-of-vibe): scripts, checkers and tests from House Notes posts, one folder per post.
 
 <!-- upstream:start -->
-Merged upstream: 89 pull requests across 14 projects, including [28 in tombii/better-ccflare](https://github.com/tombii/better-ccflare/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged), [27 in daniel-munro/leaps-in-bounds](https://github.com/daniel-munro/leaps-in-bounds/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged) and [11 in lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged).
+Merged upstream: 90 pull requests across 14 projects, including [28 in daniel-munro/leaps-in-bounds](https://github.com/daniel-munro/leaps-in-bounds/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged), [28 in tombii/better-ccflare](https://github.com/tombii/better-ccflare/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged) and [11 in lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3AStartupBros+is%3Amerged).
 <!-- upstream:end -->
 
 ## Background
